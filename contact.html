@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Us — Connect with Sungmi India Private Limited for marine accommodation enquiries, product documentation, and manufacturing partnerships.">
+    <title>Contact Us | Sungmi India Private Limited</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom Style System -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ========================================
+         NAVBAR COMPONENT (REUSED)
+    ======================================== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom">
+            <div class="container">
+                <!-- Brand Wordmark Logo Treatment -->
+                <a class="navbar-brand-sungmi" href="index.html" aria-label="Sungmi India Home">
+                    <img src="assets/images/logo/sungmi-logo.jpg" alt="Sungmi India Logo" class="brand-logo-img">
+                </a>
+
+                <!-- Mobile Hamburger Toggler -->
+                <button class="navbar-toggler navbar-toggler-custom" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Desktop Navigation Links -->
+                <div class="collapse navbar-collapse justify-content-end d-none d-lg-flex" id="navbarNav">
+                    <ul class="navbar-nav align-items-center me-4">
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="products.html">Products & Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="approvals.html">Approvals</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="infrastructure.html">Infrastructure</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="management.html">Management</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom active" href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                    <a href="#enquiry-form" class="btn-custom btn-secondary-custom btn-sm-custom">
+                        <span>Send Enquiry</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Offcanvas Drawer -->
+                <div class="offcanvas offcanvas-end offcanvas-custom d-lg-none" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header border-bottom border-secondary">
+                        <a class="navbar-brand-sungmi" href="index.html">
+                            <img src="assets/images/logo/sungmi-logo.jpg" alt="Sungmi India Logo" class="brand-logo-img">
+                        </a>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body d-flex flex-column justify-content-between py-4">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="about.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="products.html">Products & Solutions</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="approvals.html">Approvals & Certifications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="infrastructure.html">Infrastructure</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="management.html">Management</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom active" href="contact.html">Contact Us</a>
+                            </li>
+                        </ul>
+                        <div class="mt-4 pt-3 border-top border-secondary">
+                            <a href="#enquiry-form" class="btn-custom btn-secondary-custom w-100 justify-content-center">
+                                <span>Send Enquiry</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- ========================================
+             SECTION 1 — CONTACT HERO
+        ======================================== -->
+        <section class="hero-inner" style="background-image: url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1920&auto=format&fit=crop');">
+            <div class="hero-inner-overlay"></div>
+            <div class="container hero-inner-content">
+                <div class="row">
+                    <div class="col-lg-9 col-xl-8">
+                        <div class="reveal-up">
+                            <ul class="breadcrumb-custom">
+                                <li><a href="index.html">Home</a></li>
+                                <li class="separator"><i class="bi bi-chevron-right"></i></li>
+                                <li class="active">Contact Us</li>
+                            </ul>
+                            <span class="eyebrow-text">CONTACT SUNGMI INDIA</span>
+                        </div>
+                        <h1 class="h1-custom text-white reveal-up mb-3" style="font-size: clamp(2.2rem, 3.8vw, 3.25rem);">
+                            Let's Discuss Your Marine Requirements
+                        </h1>
+                        <p class="lead-text text-light reveal-up" style="max-width: 760px;">
+                            Connect with our engineering and project management team in Goa to discuss accommodation systems, fire protection doors, wall/ceiling panels, wet units, modular cabins, and type approval specifications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 2 — CONTACT INFORMATION
+        ======================================== -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow-text">GET IN TOUCH</span>
+                    <h2 class="section-title">Connect With Our Team</h2>
+                    <p class="section-description">
+                        Verified contact channels for Sungmi India Private Limited.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Contact Card 01: Location -->
+                    <div class="col-lg-4 col-md-6 reveal-up">
+                        <div class="contact-info-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="eyebrow-text text-success mb-0">LOCATION 01</span>
+                                <i class="bi bi-geo-alt-fill text-success fs-3"></i>
+                            </div>
+                            <h3 class="h4-custom text-navy mb-2">Manufacturing Plant & Address</h3>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.65;">
+                                Plot No. I-10, Verna Industrial Estate, Phase-IV, Survey No.259, Loutolim, Salcete, Goa 403722, India
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Card 02: Email -->
+                    <div class="col-lg-4 col-md-6 reveal-up">
+                        <div class="contact-info-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="eyebrow-text text-success mb-0">EMAIL 02</span>
+                                <i class="bi bi-envelope-fill text-success fs-3"></i>
+                            </div>
+                            <h3 class="h4-custom text-navy mb-2">Email Inquiries</h3>
+                            <p class="small-text text-secondary mb-2">Direct technical & sales inquiry email:</p>
+                            <a href="mailto:uday@sungmi.co.in" class="contact-link-hover">uday@sungmi.co.in</a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Card 03: Phone -->
+                    <div class="col-lg-4 col-md-6 reveal-up">
+                        <div class="contact-info-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="eyebrow-text text-success mb-0">PHONE 03</span>
+                                <i class="bi bi-telephone-fill text-success fs-3"></i>
+                            </div>
+                            <h3 class="h4-custom text-navy mb-2">Telephone</h3>
+                            <p class="small-text text-secondary mb-2">Direct phone contact:</p>
+                            <a href="tel:+919075006156" class="contact-link-hover">+91 9075006156</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 3 — PROJECT ENQUIRY FORM
+        ======================================== -->
+        <section id="enquiry-form" class="section-padding bg-industrial">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow-text">START A CONVERSATION</span>
+                    <h2 class="section-title">Tell Us About Your Requirements</h2>
+                    <p class="section-description">
+                        Provide details regarding your project specifications, product needs, or approval documentation requests.
+                    </p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 col-xl-9 reveal-up">
+                        
+                        <!-- Form Container Block -->
+                        <div id="enquiryFormContainer" class="card-custom bg-white p-4 p-md-5">
+                            <form id="enquiryForm" novalidate>
+                                <!-- Row 1: Full Name & Company -->
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <label for="fullName" class="form-label-custom">Full Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control form-control-custom" id="fullName" placeholder="Enter your full name" required>
+                                        <div class="invalid-feedback">Please enter your full name.</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="companyName" class="form-label-custom">Company Name</label>
+                                        <input type="text" class="form-control form-control-custom" id="companyName" placeholder="Enter company or shipyard name">
+                                    </div>
+                                </div>
+
+                                <!-- Row 2: Email & Phone -->
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label-custom">Email Address <span class="text-danger">*</span></label>
+                                        <input type="email" class="form-control form-control-custom" id="email" placeholder="name@company.com" required>
+                                        <div class="invalid-feedback">Please enter a valid email address.</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label-custom">Phone Number</label>
+                                        <input type="tel" class="form-control form-control-custom" id="phone" placeholder="+91 XXXXX XXXXX">
+                                    </div>
+                                </div>
+
+                                <!-- Row 3: Country & Enquiry Type -->
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <label for="country" class="form-label-custom">Country / Region</label>
+                                        <input type="text" class="form-control form-control-custom" id="country" placeholder="e.g. India, UAE, USA, Australia">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="enquiryType" class="form-label-custom">Enquiry Type <span class="text-danger">*</span></label>
+                                        <select class="form-select form-select-custom" id="enquiryType" required>
+                                            <option value="" selected>Select an enquiry type</option>
+                                            <option value="Product Information">Product Information</option>
+                                            <option value="Project Requirement">Project Requirement</option>
+                                            <option value="Type Approvals">Type Approvals</option>
+                                            <option value="Manufacturing Capability">Manufacturing Capability</option>
+                                            <option value="General Enquiry">General Enquiry</option>
+                                        </select>
+                                        <div class="invalid-feedback">Please select an enquiry type.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Row 4: Product of Interest -->
+                                <div class="mb-3">
+                                    <label for="productInterest" class="form-label-custom">Product / Solution of Interest</label>
+                                    <select class="form-select form-select-custom" id="productInterest">
+                                        <option value="" selected>Select a product or solution</option>
+                                        <option value="Fire Resistant Doors">Fire Resistant Doors</option>
+                                        <option value="Wall Panels">Wall Panels</option>
+                                        <option value="Ceiling Panels">Ceiling Panels</option>
+                                        <option value="Marine Wet Units">Marine Wet Units</option>
+                                        <option value="Modular Cabins">Modular Cabins</option>
+                                        <option value="Multiple Solutions">Multiple Solutions</option>
+                                        <option value="Other / General Requirement">Other / General Requirement</option>
+                                    </select>
+                                </div>
+
+                                <!-- Row 5: Message Textarea -->
+                                <div class="mb-4">
+                                    <label for="message" class="form-label-custom">Project Details / Message <span class="text-danger">*</span></label>
+                                    <textarea class="form-control form-control-custom" id="message" rows="5" placeholder="Tell us about your project or requirements..." required></textarea>
+                                    <div class="invalid-feedback">Please enter your project details or message.</div>
+                                </div>
+
+                                <!-- Privacy Note -->
+                                <div class="mb-4">
+                                    <p class="small-text text-muted mb-0" style="font-size: 0.825rem;">
+                                        <i class="bi bi-shield-lock me-1 text-success"></i>
+                                        Please provide only the information relevant to your enquiry.
+                                    </p>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div>
+                                    <button type="submit" class="btn-custom btn-primary-custom btn-lg-custom w-100 justify-content-center">
+                                        <span>Send Enquiry</span>
+                                        <i class="bi bi-send-fill ms-2"></i>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Frontend Success State Box (Hidden initially) -->
+                        <div id="enquirySuccessState" class="success-state-box" style="display: none;">
+                            <i class="bi bi-check-circle-fill text-success display-4 mb-3 d-block"></i>
+                            <h3 class="h2-custom text-navy mb-2">Enquiry Details Captured</h3>
+                            <p class="lead-text text-secondary mb-4" style="max-width: 600px; margin-left: auto; margin-right: auto;">
+                                Your enquiry details have been captured in this website demo. Backend submission can be connected to email or a CRM in the next implementation phase.
+                            </p>
+                            <button id="resetFormBtn" class="btn-custom btn-secondary-custom">
+                                <span>Send Another Enquiry</span>
+                                <i class="bi bi-arrow-counterclockwise"></i>
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 4 — WHAT CAN WE HELP WITH?
+        ======================================== -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow-text">PROJECT DISCUSSIONS</span>
+                    <h2 class="section-title">How Can We Support Your Requirements?</h2>
+                    <p class="section-description">
+                        Overview of key discussion areas with our marine accommodation team.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <div class="eyebrow-text text-success mb-2">01</div>
+                            <h4 class="card-title-custom">Product Solutions</h4>
+                            <p class="small-text text-secondary mb-3" style="line-height: 1.6;">
+                                Fire resistant doors, wall systems, ceiling systems, wet units, and modular cabins.
+                            </p>
+                            <a href="products.html" class="small-text fw-bold text-navy text-decoration-none">
+                                View Products <i class="bi bi-arrow-right text-success ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <div class="eyebrow-text text-success mb-2">02</div>
+                            <h4 class="card-title-custom">Project Requirements</h4>
+                            <p class="small-text text-secondary mb-3" style="line-height: 1.6;">
+                                Discuss product requirements for commercial, naval, and offshore vessel applications.
+                            </p>
+                            <a href="#enquiry-form" class="small-text fw-bold text-navy text-decoration-none">
+                                Start Inquiry <i class="bi bi-arrow-right text-success ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <div class="eyebrow-text text-success mb-2">03</div>
+                            <h4 class="card-title-custom">Type Approvals</h4>
+                            <p class="small-text text-secondary mb-3" style="line-height: 1.6;">
+                                Discuss applicable SOLAS, IMO FTP Code, and classification documentation.
+                            </p>
+                            <a href="approvals.html" class="small-text fw-bold text-navy text-decoration-none">
+                                View Approvals <i class="bi bi-arrow-right text-success ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <div class="eyebrow-text text-success mb-2">04</div>
+                            <h4 class="card-title-custom">Manufacturing Capability</h4>
+                            <p class="small-text text-secondary mb-3" style="line-height: 1.6;">
+                                Learn more about CNC metal fabrication, welding, lamination, and quality testing.
+                            </p>
+                            <a href="infrastructure.html" class="small-text fw-bold text-navy text-decoration-none">
+                                View Facility <i class="bi bi-arrow-right text-success ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 5 — FACILITY LOCATION
+        ======================================== -->
+        <section class="section-padding bg-off-white">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 reveal-up">
+                        <span class="eyebrow-text">OUR LOCATION</span>
+                        <h2 class="h1-custom mb-3">Based in Goa. Focused on Marine Manufacturing.</h2>
+                        <p class="lead-text mb-4">
+                            Our manufacturing operations are strategically situated in Goa's primary industrial zone for efficient logistics and marine distribution.
+                        </p>
+
+                        <div class="facility-card-custom mb-4">
+                            <h4 class="h3-custom mb-2">Sungmi India Manufacturing Plant</h4>
+                            <p class="small-text text-secondary mb-3">
+                                Plot No. I-10, Verna Industrial Estate, Phase-IV, Survey No.259, Loutolim, Salcete, Goa 403722, India
+                            </p>
+                            <div class="d-flex flex-column gap-2 small-text text-navy fw-semibold">
+                                <div><i class="bi bi-envelope-fill text-success me-2"></i> uday@sungmi.co.in</div>
+                                <div><i class="bi bi-telephone-fill text-success me-2"></i> +91 9075006156</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 reveal-up">
+                        <div class="image-frame-custom">
+                            <img src="assets/images/facility/facility.png" alt="Sungmi India Manufacturing Plant in Verna Industrial Estate, Goa" loading="lazy">
+                            <div class="image-frame-badge">
+                                <span class="badge-title">Verna Industrial Estate</span>
+                                <span class="badge-sub">Goa Manufacturing Plant</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 6 — PRODUCT ENQUIRY QUICK LINKS
+        ======================================== -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="section-header text-center reveal-up mb-4">
+                    <span class="eyebrow-text">EXPLORE BEFORE YOU ENQUIRE</span>
+                    <h2 class="section-title">Find the Right Solution</h2>
+                    <p class="section-description">
+                        Jump directly to detailed product specifications across our five primary solution categories.
+                    </p>
+                </div>
+
+                <div class="row g-3 justify-content-center reveal-up">
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html#fire-doors" class="quick-link-chip">
+                            <span>Fire Resistant Doors</span>
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html#wall-panels" class="quick-link-chip">
+                            <span>Wall Panels</span>
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html#ceiling-panels" class="quick-link-chip">
+                            <span>Ceiling Panels</span>
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html#wet-units" class="quick-link-chip">
+                            <span>Marine Wet Units</span>
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <a href="products.html#modular-cabins" class="quick-link-chip">
+                            <span>Modular Cabins</span>
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 7 — FINAL CTA
+        ======================================== -->
+        <section class="section-padding bg-navy-industrial">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8 reveal-up">
+                        <span class="eyebrow-text text-success mb-2">GET STARTED</span>
+                        <h2 class="display-heading text-white mb-3">Ready to Start the Conversation?</h2>
+                        <p class="lead-text text-light mb-4">
+                            Connect with Sungmi India to discuss your product, project, or marine accommodation requirements.
+                        </p>
+                        <div class="d-flex justify-content-center flex-wrap gap-3">
+                            <a href="#enquiry-form" class="btn-custom btn-secondary-custom btn-lg-custom">
+                                <span>Send an Enquiry</span>
+                                <i class="bi bi-chat-dots-fill"></i>
+                            </a>
+                            <a href="products.html" class="btn-custom btn-outline-light-custom btn-lg-custom">
+                                <span>Explore Products</span>
+                                <i class="bi bi-box-seam-fill"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================
+         FOOTER COMPONENT (REUSED)
+    ======================================== -->
+    <footer class="footer-custom">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Col 1: Brand Info -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <a class="navbar-brand-sungmi mb-3 d-inline-block" href="index.html">
+                        <img src="assets/images/logo/sungmi-logo.jpg" alt="Sungmi India Logo" class="footer-brand-logo-img">
+                    </a>
+                    <p class="text-light small-text pe-lg-4 mb-4" style="line-height: 1.6;">
+                        Sungmi India Private Limited is a premier manufacturer of marine accommodation systems, fire-resistant doors, wall panels, ceiling panels, wet units, and modular cabins for commercial, naval, and offshore vessels.
+                    </p>
+                </div>
+
+                <!-- Col 2: Navigation Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-widget-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="management.html">Management</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Product Solutions -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-widget-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Products & Solutions</a></li>
+                        <li><a href="approvals.html">Type Approvals</a></li>
+                        <li><a href="infrastructure.html">Infrastructure</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Corporate Contact Details -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-widget-title">Contact Us</h4>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>Plot No. I-10, Verna Industrial Estate, Phase-IV, Survey No.259, Loutolim, Salcete, Goa 403722</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <span>uday@sungmi.co.in</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <span>+91 9075006156</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Bar -->
+            <div class="footer-bottom">
+                <div>
+                    © 2026 Sungmi India Private Limited. All rights reserved.
+                </div>
+                <div class="text-light opacity-75">
+                    Designed for Marine Excellence
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,271 @@
+/* ==========================================================================
+   SUNGMI INDIA PRIVATE LIMITED — RESPONSIVE MEDIA QUERIES
+   Module 1 Foundation
+   ========================================================================== */
+
+/* Global Overflow Safety */
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* ========================================
+   DESKTOP / XL BREAKPOINTS (Up to 1199px)
+======================================== */
+@media (max-width: 1199.98px) {
+    :root {
+        --space-2xl: 4.5rem;
+        --space-3xl: 6rem;
+    }
+
+    .section-padding {
+        padding-top: 4.5rem;
+        padding-bottom: 4.5rem;
+    }
+
+    .section-padding-lg {
+        padding-top: 5.5rem;
+        padding-bottom: 5.5rem;
+    }
+}
+
+/* ========================================
+   TABLET BREAKPOINTS (Up to 991px)
+======================================== */
+@media (max-width: 991.98px) {
+    :root {
+        --space-xl: 3rem;
+        --space-2xl: 3.5rem;
+        --space-3xl: 4.5rem;
+    }
+
+    .section-padding {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .section-padding-sm {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .section-padding-lg {
+        padding-top: 4.5rem;
+        padding-bottom: 4.5rem;
+    }
+
+    .section-header {
+        margin-bottom: var(--space-lg);
+    }
+
+    .card-custom {
+        padding: var(--space-md);
+    }
+}
+
+/* ========================================
+   MOBILE LANDSCAPE / PHABLET (Up to 767px)
+======================================== */
+@media (max-width: 767.98px) {
+    :root {
+        --space-lg: 1.75rem;
+        --space-xl: 2.25rem;
+        --space-2xl: 3rem;
+        --space-3xl: 3.75rem;
+    }
+
+    .section-padding {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    .section-padding-sm {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    .section-padding-lg {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .btn-custom {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    .image-frame-custom img {
+        height: 280px;
+    }
+
+    .btn-custom:last-child {
+        margin-bottom: 0;
+    }
+
+
+    .section-header {
+        text-align: left !important;
+    }
+
+    .section-header.text-center {
+        text-align: left !important;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE / PORTRAIT (Up to 575px)
+======================================== */
+@media (max-width: 575.98px) {
+    :root {
+        --space-md: 1.25rem;
+        --space-lg: 1.5rem;
+        --space-xl: 2rem;
+        --space-2xl: 2.5rem;
+    }
+
+    .section-padding {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .display-heading {
+        font-size: 2.15rem;
+    }
+
+    h1,
+    .h1-custom {
+        font-size: 1.85rem;
+    }
+
+    h2,
+    .h2-custom {
+        font-size: 1.5rem;
+    }
+
+    h3,
+    .h3-custom {
+        font-size: 1.25rem;
+    }
+
+    .hero-section {
+        padding-top: 6rem;
+        padding-bottom: 3.5rem;
+        min-height: 85vh;
+    }
+
+    .hero-heading {
+        font-size: 2.1rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .image-frame-custom img {
+        height: 320px;
+    }
+
+    .showcase-card {
+        padding: 1.75rem;
+    }
+
+    .global-footprint-bar {
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .client-chip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .back-to-top {
+        bottom: 1.25rem;
+        right: 1.25rem;
+        width: 38px;
+        height: 38px;
+    }
+
+    .hero-inner {
+        min-height: 48vh;
+        padding-top: 5.5rem;
+        padding-bottom: 3rem;
+    }
+
+    .ecosystem-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .ecosystem-connector {
+        display: none;
+    }
+
+    .product-nav-strip {
+        top: 60px;
+        padding: 0.65rem 0;
+    }
+
+    .product-nav-item {
+        padding: 0.5rem 0.85rem;
+        font-size: 0.8rem;
+    }
+
+    .table-responsive-custom {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin-bottom: 1rem;
+    }
+
+    .approval-matrix-table th,
+    .approval-matrix-table td {
+        padding: 0.85rem 0.9rem;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    .process-flow-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .process-connector-arrow {
+        display: none;
+    }
+
+    .profile-card-large {
+        padding: 1.25rem;
+    }
+
+    .profile-img-container {
+        width: 170px;
+        height: 215px;
+        min-height: auto;
+        margin: 0 auto;
+    }
+
+    .profile-content {
+        padding: 0.5rem 0;
+    }
+
+    .leadership-card-custom {
+        padding: 1.25rem;
+    }
+
+    .leadership-img-wrapper {
+        height: 180px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199.98px) {
+
+    .ecosystem-grid,
+    .process-flow-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.25rem;
+    }
+
+    .ecosystem-connector,
+    .process-connector-arrow {
+        display: none;
+    }
+}

@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Products & Solutions — Fire-resistant doors, wall panels, ceiling panels, marine wet units, and modular cabin solutions by Sungmi India Private Limited.">
+    <title>Products & Solutions | Sungmi India Private Limited</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom Style System -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ========================================
+         NAVBAR COMPONENT (REUSED)
+    ======================================== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom">
+            <div class="container">
+                <!-- Brand Wordmark Logo Treatment -->
+                <a class="navbar-brand-sungmi" href="index.html" aria-label="Sungmi India Home">
+                    <img src="assets/images/logo/sungmi-logo.jpg" alt="Sungmi India Logo" class="brand-logo-img">
+                </a>
+
+                <!-- Mobile Hamburger Toggler -->
+                <button class="navbar-toggler navbar-toggler-custom" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Desktop Navigation Links -->
+                <div class="collapse navbar-collapse justify-content-end d-none d-lg-flex" id="navbarNav">
+                    <ul class="navbar-nav align-items-center me-4">
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom active" href="products.html">Products & Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="approvals.html">Approvals</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="infrastructure.html">Infrastructure</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="management.html">Management</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn-custom btn-secondary-custom btn-sm-custom">
+                        <span>Send Enquiry</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Offcanvas Drawer -->
+                <div class="offcanvas offcanvas-end offcanvas-custom d-lg-none" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header border-bottom border-secondary">
+                        <a class="navbar-brand-sungmi" href="index.html">
+                            <img src="assets/images/logo/sungmi-logo.jpg" alt="Sungmi India Logo" class="brand-logo-img">
+                        </a>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body d-flex flex-column justify-content-between py-4">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="about.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom active" href="products.html">Products & Solutions</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="approvals.html">Approvals & Certifications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="infrastructure.html">Infrastructure</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="management.html">Management</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-custom" href="contact.html">Contact Us</a>
+                            </li>
+                        </ul>
+                        <div class="mt-4 pt-3 border-top border-secondary">
+                            <a href="contact.html" class="btn-custom btn-secondary-custom w-100 justify-content-center">
+                                <span>Send Enquiry</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- ========================================
+             SECTION 1 — INNER PAGE HERO
+        ======================================== -->
+        <section class="hero-inner" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1920&auto=format&fit=crop');">
+            <div class="hero-inner-overlay"></div>
+            <div class="container hero-inner-content">
+                <div class="row">
+                    <div class="col-lg-9 col-xl-8">
+                        <div class="reveal-up">
+                            <ul class="breadcrumb-custom">
+                                <li><a href="index.html">Home</a></li>
+                                <li class="separator"><i class="bi bi-chevron-right"></i></li>
+                                <li class="active">Products & Solutions</li>
+                            </ul>
+                            <span class="eyebrow-text">PRODUCTS & SOLUTIONS</span>
+                        </div>
+                        <h1 class="h1-custom text-white reveal-up mb-3" style="font-size: clamp(2.2rem, 3.8vw, 3.25rem);">
+                            Integrated Systems for Marine Accommodation
+                        </h1>
+                        <p class="lead-text text-light reveal-up" style="max-width: 760px;">
+                            Sungmi India provides specialized, fire-certified architectural components and modular systems engineered for safety, durability, and rapid assembly across commercial, naval, and offshore vessels.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 2 — PRODUCT PORTFOLIO INTRO & QUICK NAV
+        ======================================== -->
+        <section class="section-padding-sm bg-white border-bottom">
+            <div class="container">
+                <div class="section-header text-center reveal-up mb-4">
+                    <span class="eyebrow-text">OUR PORTFOLIO</span>
+                    <h2 class="section-title">Engineered Components. Integrated Marine Spaces.</h2>
+                    <p class="section-description">
+                        Explore our five core product lines designed for marine, naval, and offshore accommodation environments.
+                    </p>
+                </div>
+
+                <!-- Quick Nav Anchor Strip -->
+                <div class="product-nav-strip reveal-up">
+                    <div class="container">
+                        <div class="product-nav-container">
+                            <a href="#fire-doors" class="product-nav-item">
+                                <span class="nav-num">01</span>
+                                <span>Fire Resistant Doors</span>
+                            </a>
+                            <a href="#wall-panels" class="product-nav-item">
+                                <span class="nav-num">02</span>
+                                <span>Wall Panels</span>
+                            </a>
+                            <a href="#ceiling-panels" class="product-nav-item">
+                                <span class="nav-num">03</span>
+                                <span>Ceiling Panels</span>
+                            </a>
+                            <a href="#wet-units" class="product-nav-item">
+                                <span class="nav-num">04</span>
+                                <span>Marine Wet Units</span>
+                            </a>
+                            <a href="#modular-cabins" class="product-nav-item">
+                                <span class="nav-num">05</span>
+                                <span>Modular Cabins</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 3 — FIRE RESISTANT DOORS
+        ======================================== -->
+        <section id="fire-doors" class="section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 reveal-up">
+                        <div class="image-frame-custom">
+                            <img src="assets/images/products/fire-registant-door.jpg" alt="Sungmi Fire Resistant Marine Doors" loading="lazy">
+                            <div class="image-frame-badge">
+                                <span class="badge-title">01 / Doors</span>
+                                <span class="badge-sub">Fire Protection</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal-up">
+                        <span class="eyebrow-text">01 / MARINE DOOR SYSTEMS</span>
+                        <h2 class="h1-custom mb-3">Fire Resistant Doors</h2>
+                        <p class="lead-text mb-4">
+                            High-performance marine doors engineered for structural integrity, fire containment, and long-term durability under demanding sea conditions.
+                        </p>
+
+                        <!-- Product Variants Grid -->
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <div class="variant-card-custom">
+                                    <h4 class="h4-custom mb-2">A-Class Fire Doors</h4>
+                                    <p class="small-text text-secondary mb-0">
+                                        Heavy-duty marine doors designed for critical bulkhead fire boundary protection.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="variant-card-custom">
+                                    <h4 class="h4-custom mb-2">B-Class Fire Doors</h4>
+                                    <p class="small-text text-secondary mb-0">
+                                        Precision accommodation doors for cabin partitions and interior corridors.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="variant-card-custom" style="border-top-color: var(--color-navy);">
+                                    <h4 class="h4-custom mb-2">Watertight & Weathertight Doors</h4>
+                                    <p class="small-text text-secondary mb-0">
+                                        Engineered perimeter sealing systems for heavy marine exposure and deckhead boundaries.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a href="contact.html" class="btn-custom btn-primary-custom">
+                                <span>Send Product Enquiry</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 4 — WALL PANELS
+        ======================================== -->
+        <section id="wall-panels" class="section-padding bg-industrial">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-lg-2 reveal-up">
+                        <div class="image-frame-custom">
+                            <img src="assets/images/products/wall-panels.jpg" alt="Sungmi Marine Interior Wall Panels" loading="lazy">
+                            <div class="image-frame-badge">
+                                <span class="badge-title">02 / Wall Panels</span>
+                                <span class="badge-sub">Acoustic & Thermal</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1 reveal-up">
+                        <span class="eyebrow-text">02 / MARINE PANEL SYSTEMS</span>
+                        <h2 class="h1-custom mb-3">Wall Panels</h2>
+                        <p class="lead-text mb-4">
+                            Engineered lining and partition systems providing acoustic dampening, thermal insulation, and fire safety for shipboard interiors.
+                        </p>
+
+                        <!-- Feature Check List -->
+                        <ul class="feature-check-list mb-4">
+                            <li>Fire-rated core construction with lightweight structural strength</li>
+                            <li>Modular interlocking joint design for rapid shipyard assembly</li>
+                            <li>Durable surface finishes suitable for high-traffic crew and passenger areas</li>
+                            <li>Integrated wireway and utility routing compatibility</li>
+                        </ul>
+
+                        <div>
+                            <a href="contact.html" class="btn-custom btn-primary-custom">
+                                <span>Send Product Enquiry</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 5 — CEILING PANELS
+        ======================================== -->
+        <section id="ceiling-panels" class="section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center g-5 mb-5">
+                    <div class="col-lg-6 reveal-up">
+                        <div class="image-frame-custom p-3 bg-off-white text-center">
+                            <img src="assets/images/products/ceiling-panels.png" alt="Sungmi Fire-Rated Marine Ceiling Panels" loading="lazy" style="max-height: 380px; width: auto; margin: 0 auto; object-fit: contain; display: block;">
+                            <div class="image-frame-badge">
+                                <span class="badge-title">03 / Ceiling Panels</span>
+                                <span class="badge-sub">Overhead Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal-up">
+                        <span class="eyebrow-text">03 / MARINE CEILING SYSTEMS</span>
+                        <h2 class="h1-custom mb-3">Ceiling Panels</h2>
+                        <p class="lead-text mb-4">
+                            Lightweight overhead protection systems engineered for seamless integration with marine lighting, air distribution, and deckhead structural boundaries.
+                        </p>
+                        <ul class="feature-check-list mb-4">
+                            <li>Lightweight fire-rated panel construction matching SOLAS standards</li>
+                            <li>Self-supporting and continuous lining overhead profiles</li>
+                            <li>Acoustic sound absorption for machinery boundaries</li>
+                            <li>Easy-access modular maintenance hatches</li>
+                        </ul>
+                        <div>
+                            <a href="contact.html" class="btn-custom btn-primary-custom">
+                                <span>Send Product Enquiry</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-4 col-md-6 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <h3 class="card-title-custom">Continuous Lining Ceiling</h3>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.65;">
+                                Clean overhead surface continuity with integrated locking profile for accommodation corridors.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <h3 class="card-title-custom">Self-Supporting Ceiling</h3>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.65;">
+                                Spanning structural systems reducing secondary deckhead grid supports in modular cabins.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <h3 class="card-title-custom">Acoustic Fire Ceiling</h3>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.65;">
+                                Enhanced sound absorption combined with fire barrier protection for machinery boundaries.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row align-items-center g-4 bg-off-white p-4 p-md-5 rounded border reveal-up">
+                    <div class="col-lg-8">
+                        <h4 class="h3-custom mb-2">Need Customized Overhead Specifications?</h4>
+                        <p class="small-text text-secondary mb-0">
+                            Our engineering team provides custom ceiling panel dimensions and surface finishes for specialized vessel deckheads.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="contact.html" class="btn-custom btn-secondary-custom">
+                            <span>Send Product Enquiry</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ========================================
+             SECTION 6 — MARINE WET UNITS
+        ======================================== -->
+        <section id="wet-units" class="section-padding bg-industrial">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 reveal-up">
+                        <div class="image-frame-custom">
+                            <img src="assets/images/products/toilet-module.png" alt="Sungmi Pre-fabricated Marine Wet Unit" loading="lazy">
+                            <div class="image-frame-badge">
+                                <span class="badge-title">04 / Wet Units</span>
+                                <span class="badge-sub">Prefabricated Modules</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal-up">
+                        <span class="eyebrow-text">04 / PREFABRICATED SOLUTIONS</span>
+                        <h2 class="h1-custom mb-3">Marine Wet Units</h2>
+                        <p class="lead-text mb-4">
+                            Pre-fabricated bathroom modules engineered off-site to streamline shipyard installation and guarantee watertight integrity.
+                        </p>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-white border rounded">
+                                    <i class="bi bi-droplet-fill text-success fs-4 mb-2 d-block"></i>
+                                    <h5 class="fw-bold mb-1">Watertight Base Tray</h5>
+                                    <p class="small-text text-muted mb-0">Integrated stainless or GRP floor pan design.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-white border rounded">
+                                    <i class="bi bi-tools text-success fs-4 mb-2 d-block"></i>
+                                    <h5 class="fw-bold mb-1">Pre-Fitted Fixtures</h5>
+                                    <p class="small-text text-muted mb-0">Factory-installed plumbing & electrical wiring.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a href="contact.html" class="btn-custom btn-primary-custom">
+                                <span>Discuss Your Requirement</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 7 — MODULAR CABINS
+        ======================================== -->
+        <section id="modular-cabins" class="section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-lg-2 reveal-up">
+                        <div class="image-frame-custom">
+                            <img src="assets/images/products/modular-cabins.png" alt="Sungmi Modular Cabin Accommodation" loading="lazy">
+                            <div class="image-frame-badge">
+                                <span class="badge-title">05 / Modular Cabins</span>
+                                <span class="badge-sub">Turnkey Quarters</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 order-lg-1 reveal-up">
+                        <span class="eyebrow-text">05 / MODULAR ACCOMMODATION</span>
+                        <h2 class="h1-custom mb-3">Modular Cabins</h2>
+                        <p class="lead-text mb-4">
+                            Complete pre-fitted accommodation quarters designed for turn-key delivery, combining walls, ceilings, doors, and wet units into unified living modules.
+                        </p>
+
+                        <ul class="feature-check-list mb-4">
+                            <li>Turnkey living accommodation for officers, crew, and passengers</li>
+                            <li>High acoustic attenuation for crew rest and thermal comfort</li>
+                            <li>Pre-assembled interior fittings reducing onboard fitting hours</li>
+                            <li>Engineered structural rigidity for heavy sea conditions</li>
+                        </ul>
+
+                        <div>
+                            <a href="contact.html" class="btn-custom btn-primary-custom">
+                                <span>Send Product Enquiry</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 8 — INTEGRATED MARINE ACCOMMODATION
+        ======================================== -->
+        <section class="section-padding bg-off-white">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow-text">ONE INTEGRATED APPROACH</span>
+                    <h2 class="section-title">From Individual Components to Complete Marine Spaces</h2>
+                    <p class="section-description">
+                        How our five core product lines combine into complete, certified marine interior spaces.
+                    </p>
+                </div>
+
+                <!-- Product Ecosystem Integration Flow -->
+                <div class="ecosystem-container reveal-up mb-5">
+                    <div class="ecosystem-grid">
+                        <div class="ecosystem-step">
+                            <div class="ecosystem-icon"><i class="bi bi-door-closed"></i></div>
+                            <h4 class="ecosystem-title">Fire Doors</h4>
+                            <p class="ecosystem-subtitle-text">A & B Class certified</p>
+                            <div class="ecosystem-connector"><i class="bi bi-plus-lg"></i></div>
+                        </div>
+
+                        <div class="ecosystem-step">
+                            <div class="ecosystem-icon"><i class="bi bi-layout-three-columns"></i></div>
+                            <h4 class="ecosystem-title">Wall Panels</h4>
+                            <p class="ecosystem-subtitle-text">Insulated bulkhead lining</p>
+                            <div class="ecosystem-connector"><i class="bi bi-plus-lg"></i></div>
+                        </div>
+
+                        <div class="ecosystem-step">
+                            <div class="ecosystem-icon"><i class="bi bi-dash-lg"></i></div>
+                            <h4 class="ecosystem-title">Ceiling Panels</h4>
+                            <p class="ecosystem-subtitle-text">Overhead barrier systems</p>
+                            <div class="ecosystem-connector"><i class="bi bi-plus-lg"></i></div>
+                        </div>
+
+                        <div class="ecosystem-step">
+                            <div class="ecosystem-icon"><i class="bi bi-droplet"></i></div>
+                            <h4 class="ecosystem-title">Wet Units</h4>
+                            <p class="ecosystem-subtitle-text">Prefabricated bathrooms</p>
+                            <div class="ecosystem-connector"><i class="bi bi-arrow-right-short"></i></div>
+                        </div>
+
+                        <div class="ecosystem-step" style="border-color: var(--color-navy); background: var(--color-navy); color: var(--color-white);">
+                            <div class="ecosystem-icon" style="background: var(--color-green); color: var(--color-white);">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
+                            <h4 class="ecosystem-title text-white">Integrated Cabins</h4>
+                            <p class="ecosystem-subtitle-text text-light">Complete accommodation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center reveal-up">
+                    <a href="infrastructure.html" class="btn-custom btn-outline-dark-custom btn-lg-custom">
+                        <span>Explore Our Infrastructure</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 9 — APPLICATION AREAS
+        ======================================== -->
+        <section class="section-padding bg-navy-industrial">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow-text text-success">APPLICATION AREAS</span>
+                    <h2 class="section-title text-white">Built for Demanding Marine Environments</h2>
+                    <p class="section-description text-light">
+                        Engineered accommodation and architectural systems serving major maritime sectors.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="approval-focus-block">
+                            <i class="bi bi-tsunami text-success fs-2 mb-3 d-block"></i>
+                            <h4 class="text-white h4-custom mb-2">Commercial Marine</h4>
+                            <p class="text-light small-text mb-0">
+                                Cargo ships, bulkers, tankers, and container vessels requiring robust fire protection.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="approval-focus-block">
+                            <i class="bi bi-shield-lock text-success fs-2 mb-3 d-block"></i>
+                            <h4 class="text-white h4-custom mb-2">Naval Applications</h4>
+                            <p class="text-light small-text mb-0">
+                                Warships, patrol craft, and defense auxiliaries built to military specifications.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="approval-focus-block">
+                            <i class="bi bi-fuel-pump-diesel text-success fs-2 mb-3 d-block"></i>
+                            <h4 class="text-white h4-custom mb-2">Offshore Environments</h4>
+                            <p class="text-light small-text mb-0">
+                                Oil rigs, FPSOs, accommodation barges, and offshore support vessels.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="approval-focus-block">
+                            <i class="bi bi-house-door text-success fs-2 mb-3 d-block"></i>
+                            <h4 class="text-white h4-custom mb-2">Marine Accommodation</h4>
+                            <p class="text-light small-text mb-0">
+                                Passenger ferries, cruise ships, and research vessels demanding safety and comfort.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 10 — WHY CHOOSE SUNGMI SOLUTIONS
+        ======================================== -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="section-header text-center reveal-up">
+                    <span class="eyebrow-text">THE SUNGMI ADVANTAGE</span>
+                    <h2 class="section-title">Engineering, Manufacturing & Integration</h2>
+                    <p class="section-description">
+                        Core capabilities that make Sungmi India a reliable marine manufacturing partner.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <h4 class="card-title-custom">Marine-Focused Solutions</h4>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.6;">
+                                Engineered exclusively for shipboard and offshore environments.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <h4 class="card-title-custom">Integrated Portfolio</h4>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.6;">
+                                Complete 5-product interior envelope offering for single-source efficiency.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <h4 class="card-title-custom">Manufacturing Plant</h4>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.6;">
+                                In-house CNC fabrication, welding, and panel bonding facility in Goa.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 reveal-up">
+                        <div class="card-custom accent-bar-left">
+                            <h4 class="card-title-custom">Safety & Compliance</h4>
+                            <p class="small-text text-secondary mb-0" style="line-height: 1.6;">
+                                Products built to adhere to global maritime fire and structural codes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SECTION 11 — FINAL PRODUCT ENQUIRY CTA
+        ======================================== -->
+        <section class="section-padding bg-navy-industrial">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8 reveal-up">
+                        <span class="eyebrow-text text-success mb-2">PRODUCT ENQUIRIES</span>
+                        <h2 class="display-heading text-white mb-3">Looking for the Right Solution for Your Marine Project?</h2>
+                        <p class="lead-text text-light mb-4">
+                            Connect with our team to discuss product requirements and marine accommodation solutions.
+                        </p>
+                        <div class="d-flex justify-content-center flex-wrap gap-3">
+                            <a href="contact.html" class="btn-custom btn-secondary-custom btn-lg-custom">
+                                <span>Send an Enquiry</span>
+                                <i class="bi bi-send-fill"></i>
+                            </a>
+                            <a href="contact.html" class="btn-custom btn-outline-light-custom btn-lg-custom">
+                                <span>Contact Our Team</span>
+                                <i class="bi bi-telephone-fill"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================
+         FOOTER COMPONENT (REUSED)
+    ======================================== -->
+    <footer class="footer-custom">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Col 1: Brand Info -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <a class="navbar-brand-sungmi mb-3 d-inline-block" href="index.html">
+                        <img src="assets/images/logo/sungmi-logo.jpg" alt="Sungmi India Logo" class="footer-brand-logo-img">
+                    </a>
+                    <p class="text-light small-text pe-lg-4 mb-4" style="line-height: 1.6;">
+                        Sungmi India Private Limited is a premier manufacturer of marine accommodation systems, fire-resistant doors, wall panels, ceiling panels, wet units, and modular cabins for commercial, naval, and offshore vessels.
+                    </p>
+                </div>
+
+                <!-- Col 2: Navigation Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-widget-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="management.html">Management</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Product Solutions -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-widget-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Products & Solutions</a></li>
+                        <li><a href="approvals.html">Type Approvals</a></li>
+                        <li><a href="infrastructure.html">Infrastructure</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Corporate Contact Details -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-widget-title">Contact Us</h4>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>Plot No. I-10, Verna Industrial Estate, Phase-IV, Survey No.259, Loutolim, Salcete, Goa 403722</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <span>uday@sungmi.co.in</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <span>+91 9075006156</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Bar -->
+            <div class="footer-bottom">
+                <div>
+                    © 2026 Sungmi India Private Limited. All rights reserved.
+                </div>
+                <div class="text-light opacity-75">
+                    Designed for Marine Excellence
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" class="back-to-top" aria-label="Scroll to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
